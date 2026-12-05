@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-05 01:27 SGT",
+  "updated_at": "2026-12-05 10:51 SGT",
   "assets": {
     "gold": {
-      "price": 3788.3,
+      "price": 3820.1001,
       "baseline": 5230,
-      "delta": -1441.7,
-      "pct": -27.57,
+      "delta": -1409.8999,
+      "pct": -26.96,
       "src": "Bitget/Intellectia",
       "base_date": "2026-02-27"
     },
     "oil": {
-      "price": 82.73,
+      "price": 83.07,
       "baseline": 63.8,
-      "delta": 18.93,
-      "pct": 29.67,
+      "delta": 19.27,
+      "pct": 30.2,
       "src": "FXDailyReport",
       "base_date": "2026-02-27"
     },
     "dxy": {
-      "price": 104.818,
+      "price": 104.898,
       "baseline": 97.57,
-      "delta": 7.248,
-      "pct": 7.43,
+      "delta": 7.328,
+      "pct": 7.51,
       "src": "FXDailyReport",
       "base_date": "2026-02-27"
     },
     "btc": {
-      "price": 50539,
+      "price": 43810,
       "baseline": 65000,
-      "delta": -14461,
-      "pct": -22.25,
+      "delta": -21190,
+      "pct": -32.6,
       "src": "CoinDesk",
       "base_date": "2026-02-27"
     },
     "sp500": {
-      "price": 7322.7402,
+      "price": 7297.0698,
       "baseline": 6878.88,
-      "delta": 443.8602,
-      "pct": 6.45,
+      "delta": 418.1898,
+      "pct": 6.08,
       "src": "CNBC Official",
       "base_date": "2026-02-27"
     },
     "nasdaq": {
-      "price": 24276.3633,
+      "price": 24186.7793,
       "baseline": 22668.21,
-      "delta": 1608.1533,
-      "pct": 7.09,
+      "delta": 1518.5693,
+      "pct": 6.7,
       "src": "CNBC Official",
       "base_date": "2026-02-27"
     },
@@ -58,25 +58,25 @@
       "base_date": "2026-02-27"
     },
     "hsi": {
-      "price": 22272.52,
+      "price": 22272.5195,
       "baseline": 26630.54,
-      "delta": -4358.02,
+      "delta": -4358.0205,
       "pct": -16.36,
       "src": "Yahoo Finance",
       "base_date": "2026-02-27"
     },
     "sti": {
-      "price": 5008.41,
+      "price": 5008.4102,
       "baseline": 4995.07,
-      "delta": 13.34,
+      "delta": 13.3402,
       "pct": 0.27,
       "src": "Yahoo Finance",
       "base_date": "2026-02-27"
     },
     "twii": {
-      "price": 40963.46,
+      "price": 40963.4609,
       "baseline": 35414.49,
-      "delta": 5548.97,
+      "delta": 5548.9709,
       "pct": 15.67,
       "src": "Yahoo Finance",
       "base_date": "2026-02-27"
