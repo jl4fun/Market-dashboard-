@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-08 19:07 SGT",
+  "updated_at": "2026-12-08 19:50 SGT",
   "assets": {
     "gold": {
-      "price": 3804.2,
+      "price": 3804.6001,
       "baseline": 5230,
-      "delta": -1425.8,
-      "pct": -27.26,
+      "delta": -1425.3999,
+      "pct": -27.25,
       "src": "Bitget/Intellectia",
       "base_date": "2026-02-27"
     },
     "oil": {
-      "price": 82.37,
+      "price": 82.47,
       "baseline": 63.8,
-      "delta": 18.57,
-      "pct": 29.11,
+      "delta": 18.67,
+      "pct": 29.26,
       "src": "FXDailyReport",
       "base_date": "2026-02-27"
     },
     "dxy": {
-      "price": 104.793,
+      "price": 104.836,
       "baseline": 97.57,
-      "delta": 7.223,
-      "pct": 7.4,
+      "delta": 7.266,
+      "pct": 7.45,
       "src": "FXDailyReport",
       "base_date": "2026-02-27"
     },
     "btc": {
-      "price": 47654,
+      "price": 47840,
       "baseline": 65000,
-      "delta": -17346,
-      "pct": -26.69,
+      "delta": -17160,
+      "pct": -26.4,
       "src": "CoinDesk",
       "base_date": "2026-02-27"
     },
