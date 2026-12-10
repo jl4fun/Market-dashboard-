@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-10 17:26 SGT",
+  "updated_at": "2026-12-10 22:43 SGT",
   "assets": {
     "gold": {
-      "price": 3788.1001,
+      "price": 3809.8999,
       "baseline": 5230,
-      "delta": -1441.8999,
-      "pct": -27.57,
+      "delta": -1420.1001,
+      "pct": -27.15,
       "src": "Bitget/Intellectia",
       "base_date": "2026-02-27"
     },
     "oil": {
-      "price": 81.7,
+      "price": 83.02,
       "baseline": 63.8,
-      "delta": 17.9,
-      "pct": 28.06,
+      "delta": 19.22,
+      "pct": 30.13,
       "src": "FXDailyReport",
       "base_date": "2026-02-27"
     },
     "dxy": {
-      "price": 104.852,
+      "price": 105.172,
       "baseline": 97.57,
-      "delta": 7.282,
-      "pct": 7.46,
+      "delta": 7.602,
+      "pct": 7.79,
       "src": "FXDailyReport",
       "base_date": "2026-02-27"
     },
     "btc": {
-      "price": 47796,
+      "price": 48215,
       "baseline": 65000,
-      "delta": -17204,
-      "pct": -26.47,
+      "delta": -16785,
+      "pct": -25.82,
       "src": "CoinDesk",
       "base_date": "2026-02-27"
     },
     "sp500": {
-      "price": 7258.0698,
+      "price": 7258.0898,
       "baseline": 6878.88,
-      "delta": 379.1898,
+      "delta": 379.2098,
       "pct": 5.51,
       "src": "CNBC Official",
       "base_date": "2026-02-27"
     },
     "nasdaq": {
-      "price": 24063.3809,
+      "price": 24168.5156,
       "baseline": 22668.21,
-      "delta": 1395.1709,
-      "pct": 6.15,
+      "delta": 1500.3056,
+      "pct": 6.62,
       "src": "CNBC Official",
       "base_date": "2026-02-27"
     },
@@ -66,10 +66,10 @@
       "base_date": "2026-02-27"
     },
     "sti": {
-      "price": 4906.4102,
+      "price": 4909.1401,
       "baseline": 4995.07,
-      "delta": -88.6598,
-      "pct": -1.77,
+      "delta": -85.9299,
+      "pct": -1.72,
       "src": "Yahoo Finance",
       "base_date": "2026-02-27"
     },
