@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 14:43 SGT",
+  "updated_at": "2026-12-25 15:38 SGT",
   "assets": {
     "gold": {
       "price": 3646.7,
@@ -26,10 +26,10 @@
       "base_date": "2026-02-27"
     },
     "btc": {
-      "price": 49711,
+      "price": 49586,
       "baseline": 65000,
-      "delta": -15289,
-      "pct": -23.52,
+      "delta": -15414,
+      "pct": -23.71,
       "src": "CoinDesk",
       "base_date": "2026-02-27"
     },
@@ -50,10 +50,10 @@
       "base_date": "2026-02-27"
     },
     "sse": {
-      "price": 3564.8601,
+      "price": 3557.7366,
       "baseline": 4162.88,
-      "delta": -598.0199,
-      "pct": -14.37,
+      "delta": -605.1434,
+      "pct": -14.54,
       "src": "Yahoo Finance",
       "base_date": "2026-02-27"
     },
