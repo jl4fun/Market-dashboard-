@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 16:09 SGT",
+  "updated_at": "2027-01-02 00:56 SGT",
   "assets": {
     "gold": {
       "price": 3596.7,
@@ -26,10 +26,10 @@
       "base_date": "2026-02-27"
     },
     "btc": {
-      "price": 49364,
+      "price": 49067,
       "baseline": 65000,
-      "delta": -15636,
-      "pct": -24.06,
+      "delta": -15933,
+      "pct": -24.51,
       "src": "CoinDesk",
       "base_date": "2026-02-27"
     },
